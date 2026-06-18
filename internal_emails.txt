@@ -1,0 +1,60 @@
+From: sarah.mktg@company.com
+To: james.okonkwo@company.com
+Subject: Q2 Campaign Brief — Final Approval
+Date: 2026-03-28
+
+James — attached is the final Q2 brief for NovaPulse. Key targets for the team:
+- Social CPA at or below $100 with $5K/month cap on Q2_Brand_Awareness
+- Search CPA at or below $35 on Q2_Performance_Search
+- 300+ qualified conversions by June 30
+
+We launch April 1. Creative Set A (Product Demo video) goes live first; Set B (Minimalist/Abstract) rotates in April 10 as a refresh test. Dev confirmed mobile QA on /trial-q2 before the 10th.
+
+---
+
+From: sarah.mktg@company.com
+To: dev.team@company.com
+Subject: RE: Social Campaign Performance
+Date: 2026-04-16
+
+Team, I'm looking at the mid-April numbers. Social CPA has jumped to $167 against our $100 target.
+I suspect the 'Minimalist/Abstract' creative set we launched on April 10th is confusing our audience.
+Also, the lead designer mentioned that the CTA button on the landing page is slightly misaligned on mobile devices,
+which might be killing our conversion rate. Let's pivot back to the 'Product Demo' video set if we don't see
+improvement by Friday.
+
+---
+
+From: dev.team@company.com
+To: sarah.mktg@company.com
+Subject: RE: Mobile landing page fix — /trial-q2
+Date: 2026-04-19
+
+Sarah — we shipped the mobile CTA alignment fix on /trial-q2 late Friday. Page load is now 1.8s on 4G.
+Please monitor Social conversions over the next snapshot; the misalignment was affecting iOS Safari most.
+
+---
+
+From: ops.lead@company.com
+To: marketing.team@company.com
+Subject: Search Campaign — Branded Term Defense
+Date: 2026-05-02
+
+Regarding the Search campaign, conversion rates are steady, but our bidding costs are creeping up because
+Competitor X has doubled their spend on our branded terms. We are winning the clicks but paying a
+premium to defend our own brand name. May 15 snapshot shows Search CPA at $34.78 — still within the $35 brief target
+but trending the wrong direction. Recommend a 10% budget reallocation review at mid-quarter.
+
+---
+
+From: sarah.mktg@company.com
+To: marketing.team@company.com
+Subject: Q2 Mid-Quarter Review — Action Items
+Date: 2026-05-16
+
+Mid-quarter summary:
+1. Social: CPA hit $278 on May 15 — well above the $100 cap in the brief. Reverted to Product Demo creative May 8; early June recovery to $156.
+2. Search: Holding near target despite Competitor X; impression share on branded terms still above 85%.
+3. Portfolio: 393 conversions YTD through June 1 — on track for 300+ Q2 goal if Social stabilizes.
+
+Immediate actions: pause Set B creative permanently, weekly Social landing page QA, escalate branded bid strategy with Ops.

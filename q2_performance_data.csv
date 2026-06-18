@@ -1,0 +1,11 @@
+date,campaign_name,channel,impressions,clicks,conversions,spend,cpa
+2026-04-01,Q2_Brand_Awareness,Social,150000,3000,45,5000,111.11
+2026-04-01,Q2_Performance_Search,Search,20000,1500,120,4000,33.33
+2026-04-15,Q2_Brand_Awareness,Social,145000,2800,30,5000,166.67
+2026-04-15,Q2_Performance_Search,Search,25000,1600,135,4200,31.11
+2026-05-01,Q2_Brand_Awareness,Social,130000,2200,20,5000,250.0
+2026-05-01,Q2_Performance_Search,Search,28000,1800,140,4500,32.14
+2026-05-15,Q2_Brand_Awareness,Social,128000,2100,18,5000,277.78
+2026-05-15,Q2_Performance_Search,Search,31000,1950,138,4800,34.78
+2026-06-01,Q2_Brand_Awareness,Social,135000,2600,32,5000,156.25
+2026-06-01,Q2_Performance_Search,Search,29500,1880,142,4700,33.1

@@ -1,0 +1,6 @@
+{
+  "name": "Campaign Performance Auditor",
+  "description": "An elite AI CMO that ingests marketing briefs, performance data, and internal comms to provide actionable executive intelligence.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
