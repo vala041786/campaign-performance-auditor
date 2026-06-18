@@ -19,3 +19,4 @@ View your app in AI Studio: https://ai.studio/apps/65e3b6c4-bbb9-4917-a5ce-2860a
 3. Run the app:
    `npm run dev`
 # campaign-performance-auditor
+* Project Goal: Create an AI-powered "Command Center" where a user can upload campaign performance CSVs and marketing briefs, and the assistant provides an automated "Executive Summary" with actionable, data-backed recommendations. 
